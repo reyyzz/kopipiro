@@ -1,0 +1,13 @@
+:root { --coffee: #4b2e1e; --coffee-2: #6f4528; --accent: #c8873d; --cream: #faf5ee; }
+body { background: var(--cream); color: #2b2018; }
+.kp-nav { background: var(--coffee); }
+.btn-coffee { background: var(--coffee-2); border-color: var(--coffee-2); color: #fff; }
+.btn-coffee:hover { background: var(--coffee); border-color: var(--coffee); color: #fff; }
+.hero { background: linear-gradient(120deg, var(--coffee), var(--coffee-2)); color: #fff; border-radius: 1rem; }
+.product-card { border: 0; border-radius: 1rem; overflow: hidden; transition: transform .15s, box-shadow .15s; }
+.product-card:hover { transform: translateY(-3px); box-shadow: 0 .6rem 1.2rem rgba(75, 46, 30, .15); }
+.product-card img { height: 190px; object-fit: cover; background: #efe3d3; }
+.stars { color: var(--accent); letter-spacing: 1px; }
+.card { border-radius: .8rem; }
+.kpi { border-left: 5px solid var(--accent); }
+.thumb { width: 52px; height: 52px; object-fit: cover; border-radius: .5rem; background: #efe3d3; }

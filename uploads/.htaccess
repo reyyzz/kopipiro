@@ -1,0 +1,4 @@
+# Block script execution inside uploads (defense in depth)
+<FilesMatch "\.(php|phtml|phar|php[0-9])$">
+    Require all denied
+</FilesMatch>
